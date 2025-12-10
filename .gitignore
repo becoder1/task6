@@ -2,16 +2,20 @@
 __pycache__/
 *.py[cod]
 
-# 忽略所有压缩包
+# 忽略 vim 临时文件
+*.swp
+
+# 忽略所有压缩包和大文件
 *.zip
 *.tar.gz
+*.rar
 
-# 忽略大型模型文件夹 (非常重要!)
+# 忽略大型模型文件夹 (根据你之前的列表)
 qwen*/
 deberta*/
 final_model_qwen/
 
-# 忽略预测结果和临时文件 (看你需要是否保留)
+# 忽略预测结果和临时数据
 prediction/
 *.csv
 *.txt
