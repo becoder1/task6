@@ -1,0 +1,17 @@
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略所有压缩包
+*.zip
+*.tar.gz
+
+# 忽略大型模型文件夹 (非常重要!)
+qwen*/
+deberta*/
+final_model_qwen/
+
+# 忽略预测结果和临时文件 (看你需要是否保留)
+prediction/
+*.csv
+*.txt
